@@ -22,7 +22,7 @@ Este projeto foi construído utilizando as seguintes tecnologias:
 ## 🛠️ Como visualizar o projeto
 
 Você pode visualizar o site em funcionamento através do link abaixo:
-> [CLIQUE AQUI PARA ACESSAR O SITE] https://seu-usuario.github.io/nome-do-repositorio/
+> [CLIQUE AQUI PARA ACESSAR O SITE] (https://arthur-augusto-dev.github.io/Site_Delici-/)
 (Substitua o link acima pelo link que o GitHub Pages vai gerar)
 
 ## 👤 Desenvolvedor
